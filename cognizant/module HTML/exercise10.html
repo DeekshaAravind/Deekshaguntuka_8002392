@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Debugging Example</title>
+
+    <script>
+
+        let value = 10;
+
+        console.log("Value is:", value);
+
+        function testDebug() {
+
+            let number = 5;
+
+            console.log("Number is:", number);
+
+            debugger;
+
+            number++;
+
+            alert("Updated Number: " + number);
+        }
+
+    </script>
+</head>
+
+<body>
+
+    <h2>Debugging Practice</h2>
+
+    <button onclick="testDebug()">
+        Run Debugging
+    </button>
+
+</body>
+
+</html>

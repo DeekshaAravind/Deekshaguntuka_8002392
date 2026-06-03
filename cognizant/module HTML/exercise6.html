@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Event Handling</title>
+
+    <script>
+
+        function validatePhone() {
+            let phone = document.getElementById("phone").value;
+
+            if (phone.length != 10) {
+                alert("Phone number must be 10 digits");
+            }
+        }
+
+        function showFee() {
+            let event = document.getElementById("event").value;
+            let fee = "";
+
+            if (event == "Music")
+                fee = "Fee: ₹500";
+
+            else if (event == "Sports")
+                fee = "Fee: ₹300";
+
+            else
+                fee = "Fee: ₹200";
+
+            document.getElementById("fee").innerHTML = fee;
+        }
+
+        function submitForm() {
+            alert("Feedback Submitted Successfully");
+        }
+
+        function enlargeImage(img) {
+            img.style.width = "400px";
+        }
+
+        function countChars() {
+            let text =
+                document.getElementById("feedback").value;
+
+            document.getElementById("count").innerHTML =
+                "Characters: " + text.length;
+        }
+
+    </script>
+</head>
+
+<body>
+
+    <h2>Event Feedback</h2>
+
+    Phone:
+    <input type="text"
+        id="phone"
+        onblur="validatePhone()">
+
+    <br><br>
+
+    Select Event:
+    <select id="event" onchange="showFee()">
+        <option>Music</option>
+        <option>Sports</option>
+        <option>Festival</option>
+    </select>
+
+    <p id="fee"></p>
+
+    <img src="https://via.placeholder.com/200"
+        ondblclick="enlargeImage(this)"
+        width="200">
+
+    <br><br>
+
+    <textarea id="feedback"
+        onkeyup="countChars()"></textarea>
+
+    <p id="count">Characters: 0</p>
+
+    <button onclick="submitForm()">
+        Submit
+    </button>
+
+</body>
+
+</html>

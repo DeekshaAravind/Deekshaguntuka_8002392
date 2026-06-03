@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration Form</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        form {
+            width: 400px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid gray;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            font-size: 16px;
+        }
+
+        output {
+            color: green;
+            font-weight: bold;
+        }
+
+    </style>
+
+    <script>
+
+        function showConfirmation() {
+
+            document.getElementById("result").value =
+                "Registration Successful!";
+
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <form onsubmit="showConfirmation(); return false;">
+
+        <h2>Community Event Registration</h2>
+
+        <!-- Name Field -->
+        <input type="text"
+            placeholder="Enter Your Name"
+            required
+            autofocus>
+
+        <!-- Email Field -->
+        <input type="email"
+            placeholder="Enter Your Email"
+            required>
+
+        <!-- Date Field -->
+        <input type="date"
+            required>
+
+        <!-- Event Type -->
+        <select required>
+
+            <option value="">
+                Select Event Type
+            </option>
+
+            <option>
+                Music Festival
+            </option>
+
+            <option>
+                Sports Event
+            </option>
+
+            <option>
+                Food Carnival
+            </option>
+
+        </select>
+
+        <!-- Message -->
+        <textarea
+            rows="4"
+            placeholder="Enter Your Message">
+        </textarea>
+
+        <!-- Submit Button -->
+        <button type="submit">
+            Register
+        </button>
+
+        <br><br>
+
+        <!-- Output Message -->
+        <output id="result"></output>
+
+    </form>
+
+</body>
+
+</html>
